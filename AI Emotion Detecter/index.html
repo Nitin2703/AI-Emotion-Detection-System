@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Emotion Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <h1>AI Emotion Detection System</h1>
+
+        <div class="video-stage">
+            <video id="video" autoplay playsinline muted></video>
+            <canvas id="overlay"></canvas>
+        </div>
+
+        <canvas id="snapshot" hidden></canvas>
+
+        <button id="detect-button" onclick="detectEmotion()">Get Emotion</button>
+
+        <p id="status">Camera starting...</p>
+        <h2 id="result">Emotion Estimate: --</h2>
+        <div id="faces"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
